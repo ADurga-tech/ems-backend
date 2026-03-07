@@ -9,12 +9,18 @@ import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 
-@CrossOrigin(origins = "http://localhost:3000")
+//@CrossOrigin(origins = "http://localhost:3000")
+//
+//
+//@AllArgsConstructor
+//@RestController
+//@RequestMapping("/api/employees")
 
-
+@CrossOrigin("*")
 @AllArgsConstructor
 @RestController
 @RequestMapping("/api/employees")
+
 
 public class EmployeeController {
     private EmployeeService employeeService;
