@@ -12,4 +12,3 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 }
 
 
-git --version
